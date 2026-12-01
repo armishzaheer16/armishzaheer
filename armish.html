@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events </title>
+</head>
+<body>
+
+    <h1 id="heading">Welcome to Grade Checker!!</h1>
+    <label for="marksInput">Enter Marks</label>
+    <input type="number" id="marksInput"   placeholder="Enter Marks" value="90">
+    <button class="checkBtn">Click Me!</button>
+    <h1 id="result"></h1>
+    
+
+    <script>
+        let variable = document.querySelector("#marksInput").value
+        console.log(typeof(variable))
+        // console.log("This is varible value :", variable  );
+
+        if (variable >= 80){
+            document.querySelector("#result").innerHTML = "A+"
+        }
+
+        // document.querySelector("#heading").innerHTML = "10";
+        // document.querySelector("#heading").style.backgroundColor = "blue";
+        // console.log(document.querySelector("#age").value);
+
+
+    </script>
+    <style>
+        #heading{
+            background-color: aqua;;
+        }
+
+    </style>
+</body>
+</html>
